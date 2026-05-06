@@ -1,0 +1,14 @@
+# `files` in package.json is the source of truth for what ships to npm.
+# This .npmignore is a belt-and-suspenders fallback so accidentally-tracked
+# dev artifacts never publish if `files` is widened in the future.
+src/
+*.test.ts
+.github/
+tsconfig.json
+vitest.config.ts
+.gitignore
+.npmignore
+node_modules/
+coverage/
+*.log
+*.tsbuildinfo

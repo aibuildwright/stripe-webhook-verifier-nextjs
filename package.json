@@ -1,0 +1,64 @@
+{
+  "name": "@northvane/stripe-webhook-verifier-nextjs",
+  "version": "0.1.0",
+  "description": "Type-safe Stripe webhook signature verifier for Next.js 15 App Router with structured failure reasons.",
+  "license": "MIT",
+  "author": "Build Wright <hello@buildengine.tech>",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run clean && npm run build && npm test"
+  },
+  "peerDependencies": {
+    "stripe": ">=17"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "rimraf": "^6.0.1",
+    "stripe": "^17.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aibuildwright/stripe-webhook-verifier-nextjs.git"
+  },
+  "homepage": "https://github.com/aibuildwright/stripe-webhook-verifier-nextjs#readme",
+  "bugs": {
+    "url": "https://github.com/aibuildwright/stripe-webhook-verifier-nextjs/issues"
+  },
+  "keywords": [
+    "stripe",
+    "webhook",
+    "signature",
+    "verification",
+    "nextjs",
+    "next.js",
+    "app-router",
+    "typescript",
+    "edge"
+  ]
+}
